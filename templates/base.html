@@ -9,6 +9,7 @@
     filename='css/styles.css')}}"
     />
     {% block head %} {% endblock %}
+    <script src="{{url_for('static', filename='js/index.js')}}"></script>
   </head>
   <body>
     {% block body %} {% endblock %}
